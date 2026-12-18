@@ -1,0 +1,241 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-handwriting: var(--font-caveat), "Segoe Script", cursive;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bm-bg: #0f1a20;
+  --bm-panel: rgba(13, 24, 30, 0.82);
+  --bm-teal: #57b5cb;
+  --bm-teal-deep: #1b5c6e;
+  --hev-orange: #d96b16;
+  --hev-amber: #f29d38;
+  --xmas-red: #8c1922;
+  --xmas-pine: #164b38;
+  --paper-card: #faf4e6;
+  --ink-primary: #1a2328;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fondo ilustrado de la recepción de Black Mesa Navideño (fijo vía pseudo-elemento para fluidez en móvil) */
+body {
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  color: #edf6f8;
+  background-color: var(--bm-bg);
+  cursor: url("/cursor-crowbar.svg") 4 4, auto;
+}
+
+a,
+button,
+[role="tab"],
+[role="button"],
+.cursor-pointer {
+  cursor: url("/cursor-crowbar-pointer.svg") 4 4, pointer !important;
+}
+
+button:disabled,
+[disabled] {
+  cursor: not-allowed !important;
+}
+
+input,
+textarea {
+  cursor: text;
+}
+
+video {
+  cursor: auto;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: #101c22;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(9, 16, 20, 0.56) 0%,
+      rgba(10, 17, 22, 0.3) 48%,
+      rgba(9, 14, 18, 0.46) 100%
+    ),
+    url("/fondo-black-mesa-fiesta.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Panel tipo consola/terminal de recepción Black Mesa (acero azulado translúcido + luz cálida) */
+.bm-console {
+  background-color: var(--bm-panel);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(87, 181, 203, 0.08) 0%,
+      rgba(13, 24, 30, 0.04) 24%,
+      rgba(8, 14, 18, 0.28) 100%
+    );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 24px 48px -16px rgba(4, 10, 14, 0.78),
+    inset 0 1px 0 rgba(133, 212, 230, 0.18),
+    inset 0 0 0 1px rgba(87, 181, 203, 0.22);
+}
+
+/* Franja industrial-navideña (naranja HEV + cian Black Mesa + verde pino + rojo navideño) */
+.bm-festive-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    #d96b16 0px,
+    #d96b16 8px,
+    #111d24 8px,
+    #111d24 13px,
+    #1e6c7e 13px,
+    #1e6c7e 21px,
+    #111d24 21px,
+    #111d24 26px,
+    #164b38 26px,
+    #164b38 34px,
+    #111d24 34px,
+    #111d24 39px,
+    #8c1922 39px,
+    #8c1922 47px,
+    #111d24 47px,
+    #111d24 52px
+  );
+}
+
+/* Sombra que respeta los dientes perforados del borde tipo sello postal */
+.postcard-shadow {
+  filter: drop-shadow(0 12px 24px rgba(3, 9, 13, 0.55));
+}
+
+/* Perforaciones superiores e inferiores tipo sello postal */
+.postcard-stamp-y {
+  -webkit-mask:
+    radial-gradient(circle 5.5px at 50% 0, transparent 94%, #000 100%) top / 18px 50.5% repeat-x,
+    radial-gradient(circle 5.5px at 50% 100%, transparent 94%, #000 100%) bottom / 18px 50.5% repeat-x;
+  mask:
+    radial-gradient(circle 5.5px at 50% 0, transparent 94%, #000 100%) top / 18px 50.5% repeat-x,
+    radial-gradient(circle 5.5px at 50% 100%, transparent 94%, #000 100%) bottom / 18px 50.5% repeat-x;
+}
+
+/* Perforaciones laterales + borde aéreo oficial Black Mesa / Polo Norte */
+.postcard-stamp-x {
+  -webkit-mask:
+    radial-gradient(circle 5.5px at 0 50%, transparent 94%, #000 100%) left / 50.5% 18px repeat-y,
+    radial-gradient(circle 5.5px at 100% 50%, transparent 94%, #000 100%) right / 50.5% 18px repeat-y;
+  mask:
+    radial-gradient(circle 5.5px at 0 50%, transparent 94%, #000 100%) left / 50.5% 18px repeat-y,
+    radial-gradient(circle 5.5px at 100% 50%, transparent 94%, #000 100%) right / 50.5% 18px repeat-y;
+  background-color: #faf4e6;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #8c1922 0px,
+    #8c1922 10px,
+    #faf4e6 10px,
+    #faf4e6 14px,
+    #1f6c7e 14px,
+    #1f6c7e 22px,
+    #faf4e6 22px,
+    #faf4e6 26px,
+    #d96b16 26px,
+    #d96b16 30px,
+    #faf4e6 30px,
+    #faf4e6 34px,
+    #164b38 34px,
+    #164b38 42px,
+    #faf4e6 42px,
+    #faf4e6 46px
+  );
+}
+
+/* Interior de la postal: papel técnico antiguo de Black Mesa con renglones y cuadrícula muy sutil */
+.postcard-paper {
+  background-color: #faf4e6;
+  background-image:
+    radial-gradient(ellipse at top right, rgba(31, 108, 126, 0.08), transparent 52%),
+    radial-gradient(ellipse at bottom left, rgba(217, 107, 22, 0.07), transparent 48%),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 31px,
+      rgba(31, 108, 126, 0.11) 31px,
+      rgba(31, 108, 126, 0.11) 32px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 31px,
+      rgba(31, 108, 126, 0.045) 31px,
+      rgba(31, 108, 126, 0.045) 32px
+    );
+}
+
+/* Nieve sutil en el fondo (solo transform GPU para cuidar el rendimiento móvil) */
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+  }
+  50% {
+    transform: translate3d(var(--sway, 16px), 50vh, 0);
+  }
+  100% {
+    transform: translate3d(0, 110vh, 0);
+  }
+}
+
+.snowflake {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle,
+    rgba(240, 250, 255, 0.92) 0%,
+    rgba(215, 240, 248, 0.45) 65%,
+    transparent 100%
+  );
+  box-shadow: 0 0 5px rgba(180, 230, 245, 0.45);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+/* Destello breve naranja HEV al detonar el easter egg del microondas */
+@keyframes hev-alert-flash {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.bm-hev-flash {
+  animation: hev-alert-flash 0.75s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .snowflake,
+  .bm-hev-flash {
+    display: none;
+  }
+}

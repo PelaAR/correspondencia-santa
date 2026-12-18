@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <!-- Destello HEV sutil en la punta al pasar sobre elementos interactivos -->
+  <circle cx="5.5" cy="5.5" r="4.5" fill="#F29D38" fill-opacity="0.32" />
+  <path
+    d="M12.2 3.2C9.6 1.8 6.4 2.3 4.3 4.4C2.4 6.3 2 9.1 3.1 11.4C3.5 12.2 4.5 12.4 5.2 11.8L6.1 10.9C6.5 10.5 6.6 9.9 6.3 9.4C5.8 8.5 6 7.4 6.8 6.6C7.6 5.8 8.8 5.7 9.7 6.3L24.5 21.1L27.2 26.8C27.5 27.4 28.3 27.6 28.8 27.1L29.6 26.3C30.1 25.8 30 25 29.5 24.5L26.6 19.2L12.2 3.2Z"
+    fill="#111619"
+    stroke="#F29D38"
+    stroke-width="1.35"
+    stroke-linejoin="round"
+  />
+  <!-- Punta gancho metálica -->
+  <path
+    d="M11.6 4.4C9.5 3.1 6.8 3.4 5.1 5.1C3.6 6.6 3.3 8.9 4.2 10.7L5.1 9.8C4.7 8.6 5 7.2 6 6.2C7.1 5.1 8.7 4.9 10 5.6L11.6 4.4Z"
+    fill="#E2EBEF"
+  />
+  <!-- Cuerpo rojo brillante -->
+  <path
+    d="M9.8 6.4L11.7 4.5L25.4 18.2L23.5 20.1L9.8 6.4Z"
+    fill="#DF2430"
+  />
+  <path
+    d="M11.1 5.3L24.4 18.6"
+    stroke="#FF7880"
+    stroke-width="1.1"
+    stroke-linecap="round"
+  />
+  <!-- Punta inferior metálica -->
+  <path
+    d="M23.5 20.1L25.4 18.2L28.7 25.1L27.7 26.1L23.5 20.1Z"
+    fill="#D2DDE4"
+  />
+</svg>
