@@ -34,3 +34,8 @@ Formato de postal:
 ## Documentación adicional
 
 Consulta [SPEC.md](./SPEC.md) para ver el detalle completo de arquitectura, funcionalidades, ejecución local y despliegue en Cloud Run.
+
+## Autoría
+
+- **PelaAR** — Dirección creativa, concepto *Black Mesa Navideño*, despliegue y curaduría del proyecto.
+- **Antigravity (Google DeepMind)** — Coautoría en desarrollo, diseño de interfaz, integración con Vertex AI / Firestore y documentación.
